@@ -1,6 +1,8 @@
 Who Will Care? Dementia Research in Kuwait and the GCC
 Research notebooks behind the paper "Who Will Care? Citizenship, Aging and the Shrinking Family Care Base for Dementia in Kuwait".
 
+The full paper is in paper/who-will-care-paper.pdf. It is a working paper from December 2026 and has not been peer reviewed.
+
 All notebooks live in gcc_dementia_notebooks. Every one runs standalone (all data is embedded directly in the notebook, no external files needed) and was executed in full before publishing, so what you see is real output, not pasted-in numbers. Several of these document real mistakes found during an audit of this project's own earlier work, and a few document analyses that were tried and discarded. Both are included deliberately: the goal of this repository is to show the actual research process, not only the version that made it into the final paper.
 
 The core analyses (used in the paper)
