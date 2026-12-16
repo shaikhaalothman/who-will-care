@@ -7,6 +7,7 @@ The core analyses (used in the paper)
 Notebook	What it covers
 gcc_gbd_benchmarking.ipynb	GBD age-standardized dementia prevalence, GCC vs. global and comparator countries, with an uncertainty-interval test (the paper's Figure 3 / Table 3)
 kuwait_citizenship_dementia_analysis.ipynb	Kuwait's citizen vs. non-citizen estimated dementia cases, built from CSB population pyramids and GBD rates (the paper's "citizens only" data point)
+kuwait_caregiver_support_ratio.ipynb	Kuwait's citizen family caregiver support ratio, citizens aged 45-64 for each citizen aged 80 and over, observed 2012-2025 from CSB data and projected to 2050 with a sensitivity check
 gcc_decomposition_bug_fix.ipynb	The 2019-2050 case-growth decomposition, corrected after an audit found the population term had been computed on male-only data
 gcc_naive_regression_training_wheels.ipynb	The simple, contemporaneous risk-factor regression as actually run in the paper (n=13, underpowered, nothing significant)
 The rigorous extension
